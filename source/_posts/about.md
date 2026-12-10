@@ -19,6 +19,7 @@ My recent research mainly focuses on efficient and cost-effective algorithms and
 
 ## Updates
 
+- Oct 2026: I'm serving as an Area Chair for the October 2026 cycle of ACL Rolling Review (ARR).
 - July 2026: Congrats to the teams on having two papers accepted to COLM 2026!
 - May 2026: Congrats to the team on the [TokenSpeed](https://lightseek.org/blog/lightseek-tokenspeed.html) release! Happy to have co-created it and to work with such talented folks.
 - May 2026: We had three papers accepted to MLSys 2026 and one paper accepted to ICLR 2026. Congratulations to the collaborators!
