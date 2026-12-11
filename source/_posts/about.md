@@ -4,9 +4,7 @@ date: 2026-07-29 16:00:00
 top: 100
 ---
 
-I am a Principal Research Scientist at Together AI, where I work on efficient inference for large language models. My work spans speculative decoding, distributed inference, and large-scale model serving. I co-created [TokenSpeed](https://github.com/lightseekorg/tokenspeed), an open-source inference engine for agentic workloads.
-
-I work closely with [Prof. Ce Zhang](https://zhangce.github.io/). I received my Ph.D. from Zhejiang University, where I was advised by [Prof. Lidan Shou](https://person.zju.edu.cn/en/should).
+I am a Principal Research Scientist at Together AI, where I work on efficient inference for large language models. My work spans speculative decoding, distributed inference, and large-scale model serving. I co-created [TokenSpeed](https://github.com/lightseekorg/tokenspeed), an open-source inference engine for agentic workloads. I work closely with [Prof. Ce Zhang](https://zhangce.github.io/). I received my Ph.D. from Zhejiang University, where I was advised by [Prof. Lidan Shou](https://person.zju.edu.cn/en/should).
 
 Selected work by research area:
 
