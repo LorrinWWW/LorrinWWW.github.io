@@ -167,8 +167,7 @@ My recent research mainly focuses on efficient and cost-effective algorithms and
 
 ## Contact
 
-251 Rhode Island St,
-
-Together AI, San Francisco, CA 94103
+Together AI
+2 Henry Adams St, San Francisco, CA 94103
 
 Email: zjuwangjue@gmail.com
