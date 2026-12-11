@@ -4,9 +4,11 @@ date: 2026-07-29 16:00:00
 top: 100
 ---
 
-Hello, I am currently a Principal Research Scientist at Together AI, working closely with [Prof. Ce Zhang](https://zhangce.github.io/). Before that, I got my Ph.D. degree from Zhejiang University, advised by [Prof. Lidan Shou](https://person.zju.edu.cn/en/should).
+I am a Principal Research Scientist at Together AI, where I work on efficient inference for large language models. My work spans speculative decoding, distributed inference, and large-scale model serving. I co-created [TokenSpeed](https://github.com/lightseekorg/tokenspeed), an open-source inference engine for agentic workloads.
 
-My recent research mainly focuses on efficient and cost-effective algorithms and systems for LLMs:
+I work closely with [Prof. Ce Zhang](https://zhangce.github.io/). I received my Ph.D. from Zhejiang University, where I was advised by [Prof. Lidan Shou](https://person.zju.edu.cn/en/should).
+
+Selected work by research area:
 
 - Efficient Inference for Language Models
   - [SonicSampler (COLM26)](https://arxiv.org/abs/2607.20475), [Kitty (MLSys26)](https://proceedings.mlsys.org/paper_files/paper/2026/hash/e4d8d1b5120be349d3fff8878650cf45-Abstract-Conference.html), [Ladder Residual (ICML25)](https://proceedings.mlr.press/v267/zhang25bg.html), [FloE (ICML25)](https://proceedings.mlr.press/v267/zhou25j.html), [Self-Spec (ACL24)](https://arxiv.org/abs/2309.08168), [Compress \& Prompt (ICML24)](https://arxiv.org/abs/2305.11186), [Deja Vu (ICML23, Oral)](https://dl.acm.org/doi/10.5555/3618408.3619327), [SkipBERT (ACL22)](https://aclanthology.org/2022.acl-long.503/)
