@@ -32,6 +32,10 @@ My recent research mainly focuses on efficient and cost-effective algorithms and
 - May 2024: We had a paper accepted to ICML 2024. Congratulation to the collaborators!
 - Sep 2023: We had a paper accepted to NeurIPS.
 - Aug 2023: [LLaMA-7B-32K](https://huggingface.co/togethercomputer/LLaMA-2-7B-32K) and [LLaMA-7B-32K-Instruct](https://huggingface.co/togethercomputer/Llama-2-7B-32K-Instruct) have been released.
+
+<details>
+<summary style="cursor: pointer;">Earlier updates</summary>
+
 - Jun 2023: [RedPajama-7B-v1](https://www.together.xyz/blog/redpajama-7b) has been released.
 - Apr 2023: We got two papers accepted to ICML 2023!
 - Mar 2023: [OpenChatKit](https://www.together.xyz/blog/openchatkit) has been released, cheers!
@@ -46,6 +50,8 @@ My recent research mainly focuses on efficient and cost-effective algorithms and
 - Dec 2020: As the first author, I had a paper accepted to AAAI 2021.
 - Sep 2020: As the first author, I had a paper accepted to EMNLP 2020.
 - Apr 2020: As the first author, I had a paper accepted to ACL 2020.
+
+</details>
 
 <!---
 
